@@ -493426,7 +493426,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 1934114942}
-  respawnPoint: {fileID: 1689399502}
+  respawnPoint: {fileID: 86428663}
 --- !u!61 &2031430243
 BoxCollider2D:
   m_ObjectHideFlags: 0
