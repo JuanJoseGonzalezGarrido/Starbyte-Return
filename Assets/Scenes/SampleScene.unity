@@ -2019,7 +2019,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 1934114942}
-  respawnPoint: {fileID: 1689399502}
+  respawnPoint: {fileID: 86428663}
 --- !u!61 &10658675
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -296633,7 +296633,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 1934114942}
-  respawnPoint: {fileID: 1689399502}
+  respawnPoint: {fileID: 86428663}
 --- !u!61 &1087549804
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -306523,7 +306523,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 1934114942}
-  respawnPoint: {fileID: 1689399502}
+  respawnPoint: {fileID: 86428663}
 --- !u!61 &1152925615
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -380876,8 +380876,8 @@ Transform:
   m_GameObject: {fileID: 1312764439}
   serializedVersion: 2
   m_LocalRotation: {x: 0.010366227, y: 0.17526408, z: 0.1738274, w: -0.96899897}
-  m_LocalPosition: {x: 156.7157, y: 244.51488, z: 58.897118}
-  m_LocalScale: {x: 1.05743, y: 1.05743, z: 1.05743}
+  m_LocalPosition: {x: 157.31381, y: 243.75362, z: 59.17705}
+  m_LocalScale: {x: 2.0944517, y: 1.8573759, z: 1.05743}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 529631679}
@@ -407955,7 +407955,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 1934114942}
-  respawnPoint: {fileID: 1203747876}
+  respawnPoint: {fileID: 1077154181}
 --- !u!61 &1499217556
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -439888,7 +439888,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
   player: {fileID: 1934114942}
-  respawnPoint: {fileID: 1203747876}
+  respawnPoint: {fileID: 1077154181}
 --- !u!61 &1697033446
 BoxCollider2D:
   m_ObjectHideFlags: 0
